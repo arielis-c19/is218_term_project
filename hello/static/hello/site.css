@@ -40,7 +40,7 @@ input[name=message] {
 }
 
 body {
-  background-color: rgb(92, 95, 96);
+  background-color: rgb(98, 133, 145);
 }
 
 h1 {
@@ -49,4 +49,19 @@ h1 {
 
 p {
     color: rgb(223, 224, 220)
+}
+
+p {
+  position: flex;
+  right: 0px;
+  width: 300px;
+}
+
+/*Below for products page*/
+h2 {
+    color: rgb(223, 224, 220)
+}
+
+h3 {
+    color: rgb(173, 173, 226)
 }
