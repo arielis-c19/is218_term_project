@@ -1,13 +1,13 @@
 .message {
 font-weight: 600;
-color: blue;
+color: rgb(169, 169, 195);
 }
 
 .navbar {
-    background-color: rgb(21, 63, 106);
+    background-color: rgb(34, 34, 35);
     font-size: 1em;
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-    color: rgb(187, 211, 135);
+    color: rgb(223, 224, 220);
     padding: 8px 5px 8px 5px;
 }
 
@@ -37,4 +37,8 @@ input[name=message] {
 .message_list th,td {
     text-align: left;
     padding-right: 15px;
+}
+
+body {
+  background-color: rgb(92, 95, 96);
 }
